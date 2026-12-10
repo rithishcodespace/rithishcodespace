@@ -84,27 +84,11 @@
 
 ## 🏆 Achievements
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🥇 Hackathons &amp; Honors</h4>
-      <ul>
-        <li><b>🥈 2nd Place — Odoo x NMIT Hackathon 2026:</b> Among <b>7,000+ registrations</b> for a Student Clubs &amp; Events Platform.</li>
-        <li><b>🥇 1st Place — DevSpark Hackathon:</b> Won Full Stack Development among <b>120+ teams</b> with <b>Plantera</b>.</li>
-        <li><b>🏅 Top 10 — SNS Ideathon:</b> Ranked among <b>150+ teams</b> with <b>CampusMitra</b>, an academic workflow platform.</li>
-        <li><b>💯 NPTEL Top Performer:</b> Achieved a <b>100% score</b> in <i>Programming in Java</i> nationwide.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>👨‍💻 Problem Solving &amp; DSA</h4>
-      <ul>
-        <li><b>1,250+ DSA Problems Solved</b> across LeetCode, CodeChef, and GeeksforGeeks.</li>
-        <li><b>LeetCode Global Rank #18,516</b> (<b>Top 1.5%</b>) with a 300+ day active streak.</li>
-        <li>Strong command over Graph Theory, Dynamic Programming, Tries, and Trees in <a href="https://github.com/rithishcodespace/DSA-JAVA"><b>DSA-JAVA</b></a>.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+- 🥈 **2nd Place — Odoo x NMIT Hackathon 2026:** Ranked among **7,000+ registrations** for building a Student Clubs & Events Platform.
+- 🥇 **1st Place — DevSpark Hackathon:** Won Full Stack Development among **120+ teams** with **[Plantera](https://github.com/The-Plantera/Plantera-Web)**, an AI-powered sustainability platform.
+- 🏅 **Top 10 — SNS Ideathon:** Ranked among **150+ teams** with **CampusMitra**, an academic workflow platform.
+- 💯 **NPTEL Top Performer:** Achieved a **100% score** in NPTEL's *Programming in Java* nationwide.
+- 👨‍💻 **1,250+ DSA Problems Solved:** Consistent problem solver across LeetCode, CodeChef, and GeeksforGeeks — **LeetCode Global Rank #18,516 (Top 1.5%)** with a 300+ day active streak ([DSA-JAVA](https://github.com/rithishcodespace/DSA-JAVA)).
 
 <br clear="both"/>
 
@@ -184,66 +168,31 @@
   <a href="https://leetcode.com/u/rithishcodespace/"><img src="https://img.shields.io/badge/Top-1.5%25-00b8a3?style=flat-square&logo=speedtest&logoColor=white" alt="Top Percentile" /></a>
 </p>
 
-## 🚀 Flagship Systems & Featured Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/rithishcodespace/AskDB">AskDB</a> &bull; <a href="https://ask-db-ten.vercel.app/"><code>Live</code></a></h4>
-      <p><b>Agentic AI Database Assistant</b> — Translates natural-language requests into validated SQL execution via LangGraph, MCP, and SQLAlchemy.</p>
-      <ul>
-        <li>Hybrid schema retrieval: <b>Qdrant</b> dense embeddings + <b>BM25</b> + <b>RRF</b> + reranking.</li>
-        <li>Schema-versioned Redis caching, SSE progress streaming, SQLGlot validation, circuit breakers, &amp; AES-256-GCM encryption.</li>
-      </ul>
-      <code>React</code> <code>Node.js</code> <code>LangGraph</code> <code>MCP</code> <code>Qdrant</code> <code>Redis</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>💾 <a href="https://github.com/rithishcodespace/db-backup-cli">db-backup-cli</a></h4>
-      <p><b>9-Microservice Streaming Backup &amp; PITR Engine</b> — Bounded-memory backup/restore CLI for PostgreSQL, MySQL, MongoDB, and SQLite.</p>
-      <ul>
-        <li><b>PostgreSQL WAL PITR</b>, MySQL binlog incremental backups, SHA-256 verification, &amp; AES-256-GCM encryption.</li>
-        <li>Distributed locking via Redis <code>SET NX EX</code>, Lua atomic release, automatic lock renewal, &amp; <b>120+ tests</b>.</li>
-      </ul>
-      <code>TypeScript</code> <code>Node.js</code> <code>BullMQ</code> <code>Redis</code> <code>AWS S3</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🛍️ <a href="https://github.com/rithishcodespace/Humming-Tone">Humming-Tone</a> &bull; <a href="https://hummingtone.com"><code>Live</code></a></h4>
-      <p><b>3D Custom Clothing E-Commerce Platform</b> — Production freelance backend &amp; full-stack commerce architecture.</p>
-      <ul>
-        <li>REST APIs, authentication, inventory &amp; order lifecycle on <b>Node.js &amp; TiDB</b>.</li>
-        <li>Integrated <b>Razorpay</b> with cryptographic webhook verification, Cloudinary, &amp; WhatsApp alerts.</li>
-      </ul>
-      <code>Node.js</code> <code>TiDB</code> <code>React</code> <code>Razorpay</code> <code>Cloudinary</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧬 <a href="https://github.com/rithishcodespace/RAGForge">RAGForge</a> &amp; ⚡ <a href="https://github.com/rithishcodespace/PatentIQ">PatentIQ</a></h4>
-      <p><b>Production RAG &amp; Semantic Search Engines</b> — High-precision document intelligence and prior-art discovery.</p>
-      <ul>
-        <li><b>RAGForge:</b> Multi-format ingestion with hybrid semantic + keyword retrieval, neural reranking, and citation-aware LLM generation.</li>
-        <li><b>PatentIQ:</b> Automated patent prior-art search using Fastify, Pinecone, and local Ollama (Qwen 2.5).</li>
-      </ul>
-      <code>Python</code> <code>TypeScript</code> <code>Fastify</code> <code>Pinecone</code> <code>Ollama</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌿 <a href="https://github.com/The-Plantera/Plantera-Web">Plantera</a> <sub><i>(1st Place – DevSpark)</i></sub></h4>
-      <p><b>AI Environmental Intelligence Platform</b> — Satellite imagery analysis for deforestation detection and sustainability insights.</p>
-      <code>React</code> <code>Node.js</code> <code>Python ML</code> <code>Mapbox</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>☸️ <a href="https://github.com/rithishcodespace/microservices-ci-cd-orchestrator">CI/CD Orchestrator</a> &amp; 📊 <a href="https://github.com/rithishcodespace/node-monitoring-k8s">K8s Monitoring</a></h4>
-      <p><b>GitOps &amp; Observability Stack</b> — Dynamic multi-language CI/CD test matrices, Kubernetes deployments, Prometheus scrapers, &amp; Grafana alerts.</p>
-      <code>GitHub Actions</code> <code>Kubernetes</code> <code>Prometheus</code> <code>Grafana</code>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  Also check out: <a href="https://github.com/rithishcodespace/portfolio"><b>Portfolio</b></a> (<code>portfolio.rithish.site</code>) &bull; <a href="https://github.com/rithishcodespace/DSA-JAVA"><b>DSA-JAVA</b></a> (1,250+ algorithmic solutions) &bull; <a href="https://github.com/rithishcodespace/Resume_maker"><b>Resume_maker</b></a> (ATS LaTeX tailoring system)
-</p>
+## Featured Repositories & Projects
+- 🤖 **[AskDB](https://github.com/rithishcodespace/AskDB)** `React` `Node.js` `LangGraph` `MCP` `Qdrant` `RAG` `Redis` *([Live](https://ask-db-ten.vercel.app/))*
+  > Agentic AI database assistant processing natural-language requests through hybrid schema retrieval (dense embeddings, BM25, RRF, reranking), SQLGlot validation, schema-versioned Redis caching, SSE streaming, circuit breakers, and AES-256-GCM credential encryption.
+- 💾 **[db-backup-cli](https://github.com/rithishcodespace/db-backup-cli)** `TypeScript` `Node.js` `Redis` `BullMQ` `AWS S3` `Docker`
+  > 9-microservice streaming backup and restore CLI for PostgreSQL, MySQL, MongoDB, and SQLite with PostgreSQL WAL PITR, MySQL binlog incremental backups, distributed locking (`SET NX EX` + Lua), AES-256-GCM encryption, SHA-256 verification, and 120+ tests.
+- 🧠 **[Cognee Hypothesis Connector](https://github.com/topoteretes/cognee/pull/6495)** `Python` `Cognee` `Open Source` *(Merged PR #6495)*
+  > Built a Hypothesis data-source connector for Cognee converting web annotations into structured Markdown with incremental sync, cursor-based pagination, deletion reconciliation, and retry handling.
+- 🛠️ **[ESLint Core](https://github.com/eslint/eslint/pull/21218)** `JavaScript` `AST` `Static Analysis` *(Merged PR #21218)*
+  > Fixed an edge-case bug in ESLint's `no-loss-of-precision` rule involving zero literals and decimal underflow; added regression tests for subnormal values, signed zero, and non-decimal literals, passing 43 CI checks.
+- 🛍️ **[Humming-Tone](https://github.com/rithishcodespace/Humming-Tone)** `Node.js` `TiDB` `React` `Razorpay` `Cloudinary` *([Live at hummingtone.com](https://hummingtone.com))*
+  > Freelance backend & full-stack 3D custom clothing e-commerce platform with authentication, inventory and order management, Razorpay webhook verification, Cloudinary CDN, and WhatsApp notifications.
+- 🧬 **[RAGForge](https://github.com/rithishcodespace/RAGForge)** `Python` `RAG` `Hybrid Retrieval` `Neural Reranking`
+  > Retrieval-Augmented Generation platform for querying multi-format documents using hybrid semantic + keyword retrieval, neural reranking, conversational context, and citation-aware LLM generation.
+- ⚡ **[PatentIQ](https://github.com/rithishcodespace/PatentIQ)** `TypeScript` `Fastify` `Pinecone` `Ollama (Qwen2.5)`
+  > Automated patent prior-art search engine using semantic vector search with Pinecone and local LLM embeddings for technical novelty and claims analysis.
+- 🌿 **[Plantera](https://github.com/The-Plantera/Plantera-Web)** `React` `Node.js` `Python ML` `Mapbox` *(1st Place – DevSpark Hackathon)*
+  > AI-powered sustainability and environmental monitoring platform analyzing satellite imagery for deforestation detection.
+- ☸️ **[microservices-ci-cd-orchestrator](https://github.com/rithishcodespace/microservices-ci-cd-orchestrator)** `GitHub Actions` `GitOps` `Docker` `Kubernetes`
+  > End-to-end CI/CD orchestration system for microservices using GitHub Actions with dynamic test filtering, multi-language pipelines, and GitOps deployments.
+- 📊 **[node-monitoring-k8s](https://github.com/rithishcodespace/node-monitoring-k8s)** `Kubernetes` `Prometheus` `Grafana`
+  > Kubernetes microservice observability stack with Prometheus and Grafana for cluster metrics collection, alerting, and health visualization.
+- 🌐 **[portfolio](https://github.com/rithishcodespace/portfolio)** `React` `Tailwind CSS` `Vite` *([Live at portfolio.rithish.site](https://portfolio.rithish.site/))*
+  > Personal interactive developer portfolio showcasing projects, architecture, experience, and achievements.
+- 🏆 **[DSA-JAVA](https://github.com/rithishcodespace/DSA-JAVA)** `Java` `Algorithms` `Data Structures`
+  > Comprehensive Java solutions for 1,250+ algorithm and data structure problems across LeetCode, CodeChef, and GeeksforGeeks.
 
 ## Outside the Code
 
