@@ -35,38 +35,38 @@
     <td width="50%" valign="top">
       <h4>🏗️ Distributed Systems &amp; Backend Architecture</h4>
       <ul>
-        <li><b>Streaming &amp; Concurrency:</b> Built 9-microservice pipelines with <b>Kafka, BullMQ, Redis</b>, distributed locking (<code>SET NX EX</code> + Lua atomic release), and lock renewal.</li>
-        <li><b>Data Durability &amp; Security:</b> Engineered PostgreSQL WAL archiving (PITR), MySQL binlog incremental backups, SHA-256 verification, and <b>AES-256-GCM</b> encryption.</li>
-        <li><b>Polyglot Persistence:</b> Production experience across <b>PostgreSQL, MySQL, TiDB, SQLite</b>, MongoDB, and Redis.</li>
+        <li><b>Scalable Backends:</b> Designing high-throughput backend services, REST APIs, WebSockets, and event-driven microservices.</li>
+        <li><b>Concurrency &amp; Resilience:</b> Asynchronous job orchestration, distributed locking, circuit breakers, rate limiting, and fault-tolerant processing.</li>
+        <li><b>Polyglot Persistence:</b> Experience across relational (<b>PostgreSQL, MySQL, TiDB, SQLite</b>) and NoSQL/in-memory stores (<b>MongoDB, Redis</b>).</li>
       </ul>
-      <code>Node.js</code> &bull; <code>TypeScript</code> &bull; <code>Kafka</code> &bull; <code>BullMQ</code> &bull; <code>Redis</code> &bull; <code>TiDB</code>
+      <code>Node.js</code> &bull; <code>TypeScript</code> &bull; <code>Kafka</code> &bull; <code>BullMQ</code> &bull; <code>Redis</code> &bull; <code>Microservices</code>
     </td>
     <td width="50%" valign="top">
       <h4>🧠 Agentic AI, Hybrid RAG &amp; MCP</h4>
       <ul>
-        <li><b>Agentic Orchestration:</b> Designing stateful tool-using agents with <b>LangGraph</b>, Anthropic's <b>MCP</b>, and SQLAlchemy.</li>
-        <li><b>Hybrid Retrieval:</b> Combining <b>Qdrant</b> dense embeddings, <b>BM25</b>, Reciprocal Rank Fusion (RRF), and neural reranking with schema-versioned Redis caching.</li>
-        <li><b>Guardrails &amp; Reliability:</b> Query cancellation, execution timeouts, <b>SQLGlot</b> validation, circuit breakers, rate limiting, and SSE progress streaming.</li>
+        <li><b>Agentic Workflows:</b> Building stateful, tool-using AI agents with <b>LangGraph</b> and the <b>Model Context Protocol (MCP)</b>.</li>
+        <li><b>Hybrid Retrieval:</b> Engineering semantic and lexical retrieval pipelines using vector databases, rank fusion, and neural reranking.</li>
+        <li><b>AI Reliability:</b> Implementing validation guardrails, execution timeouts, semantic caching, and real-time streaming responses.</li>
       </ul>
-      <code>LangGraph</code> &bull; <code>MCP</code> &bull; <code>Qdrant</code> &bull; <code>Hybrid RAG</code> &bull; <code>SQLGlot</code>
+      <code>LangGraph</code> &bull; <code>MCP</code> &bull; <code>Qdrant</code> &bull; <code>Hybrid RAG</code> &bull; <code>LLMs</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🛠️ Open Source &amp; Static Analysis</h4>
       <ul>
-        <li><b>Cognee (<a href="https://github.com/topoteretes/cognee/pull/6495">Merged PR #6495</a>):</b> Built a Hypothesis data-source connector converting web annotations into structured Markdown with incremental sync, cursor pagination, deletion reconciliation, and retries.</li>
-        <li><b>ESLint Core (<a href="https://github.com/eslint/eslint/pull/21218">Merged PR #21218</a>):</b> Fixed edge cases in <code>no-loss-of-precision</code> for zero literals &amp; decimal underflow with regression tests passing <b>43 CI checks</b>.</li>
-        <li><b>Active OSS:</b> Contributing to AI gateways &amp; tooling across <code>BerriAI/litellm</code> and <code>cognee-community</code>.</li>
+        <li><b>Ecosystem Contributions:</b> Contributing bug fixes, data connectors, and reliability improvements to open-source developer tools and AI platforms.</li>
+        <li><b>Language Tooling:</b> Working with Abstract Syntax Trees (AST), static code analysis, and edge-case verification.</li>
+        <li><b>Developer Experience:</b> Building clean CLI tools, extensible integrations, and well-documented libraries.</li>
       </ul>
-      <code>Cognee</code> &bull; <code>ESLint Core</code> &bull; <code>AST Traversal</code> &bull; <code>Open Source</code>
+      <code>Open Source</code> &bull; <code>AST Traversal</code> &bull; <code>Static Analysis</code> &bull; <code>CLI Tooling</code>
     </td>
     <td width="50%" valign="top">
       <h4>☸️ Cloud Native, DevOps &amp; Quality</h4>
       <ul>
-        <li><b>Containers &amp; Orchestration:</b> Multi-service deployments using <b>Docker, Kubernetes</b>, and Nginx reverse proxies.</li>
-        <li><b>Observability &amp; CI/CD:</b> GitHub Actions pipelines with dynamic test matrices, <b>Prometheus</b> metric scraping, and <b>Grafana</b> dashboards.</li>
-        <li><b>Testing Rigor:</b> 120+ unit, integration, and E2E test suites using <b>Jest, Supertest</b>, and Postman.</li>
+        <li><b>Containers &amp; Orchestration:</b> Deploying multi-service architectures with <b>Docker, Kubernetes</b>, and Nginx reverse proxies.</li>
+        <li><b>Observability &amp; CI/CD:</b> Automating test and release workflows with GitHub Actions, <b>Prometheus</b>, and <b>Grafana</b>.</li>
+        <li><b>Testing Rigor:</b> Writing comprehensive unit, integration, and end-to-end test suites using <b>Jest, Supertest</b>, and Postman.</li>
       </ul>
       <code>Docker</code> &bull; <code>Kubernetes</code> &bull; <code>GitHub Actions</code> &bull; <code>AWS</code> &bull; <code>Jest</code>
     </td>
@@ -86,6 +86,7 @@
 
 - 🥈 **2nd Place — Odoo x NMIT Hackathon 2026:** Ranked among **7,000+ registrations** for building a Student Clubs & Events Platform.
 - 🥇 **1st Place — DevSpark Hackathon:** Won Full Stack Development among **120+ teams** with **[Plantera](https://github.com/The-Plantera/Plantera-Web)**, an AI-powered sustainability platform.
+- 🥇 **1st Place — BIT Hackathon:** Built and shipped a full-stack **Leave Management System**.
 - 🏅 **Top 10 — SNS Ideathon:** Ranked among **150+ teams** with **CampusMitra**, an academic workflow platform.
 - 💯 **NPTEL Top Performer:** Achieved a **100% score** in NPTEL's *Programming in Java* nationwide.
 - 👨‍💻 **1,250+ DSA Problems Solved:** Consistent problem solver across LeetCode, CodeChef, and GeeksforGeeks — **LeetCode Global Rank #18,516 (Top 1.5%)** with a 300+ day active streak ([DSA-JAVA](https://github.com/rithishcodespace/DSA-JAVA)).
